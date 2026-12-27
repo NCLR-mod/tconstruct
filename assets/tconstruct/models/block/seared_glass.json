@@ -1,0 +1,109 @@
+{
+  "textures": {
+    "particle": "tconstruct:block/seared_glass",
+    "main": "tconstruct:block/seared_glass",
+    "brick": "tconstruct:block/seared_bricks",
+    "stone": "tconstruct:block/seared_stone",
+    "glass": "tconstruct:block/seared_glass",
+    "wood": "tconstruct:block/part_builder",
+    "iron": "tconstruct:block/tinker_anvil"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brick"
+        },
+        "south": {
+          "texture": "#brick"
+        },
+        "east": {
+          "texture": "#brick"
+        },
+        "west": {
+          "texture": "#brick"
+        },
+        "up": {
+          "texture": "#brick"
+        },
+        "down": {
+          "texture": "#brick"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        2,
+        -0.18
+      ],
+      "to": [
+        14,
+        14,
+        0.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#main"
+        },
+        "south": {
+          "texture": "#main"
+        },
+        "east": {
+          "texture": "#main"
+        },
+        "west": {
+          "texture": "#main"
+        },
+        "up": {
+          "texture": "#main"
+        },
+        "down": {
+          "texture": "#main"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        2,
+        15.4
+      ],
+      "to": [
+        14,
+        14,
+        16.18
+      ],
+      "faces": {
+        "north": {
+          "texture": "#main"
+        },
+        "south": {
+          "texture": "#main"
+        },
+        "east": {
+          "texture": "#main"
+        },
+        "west": {
+          "texture": "#main"
+        },
+        "up": {
+          "texture": "#main"
+        },
+        "down": {
+          "texture": "#main"
+        }
+      }
+    }
+  ]
+}

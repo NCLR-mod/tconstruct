@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:manyullyn_nugget",
+    "tconstruct:manyullyn_nugget",
+    "tconstruct:manyullyn_nugget",
+    "tconstruct:manyullyn_nugget",
+    "tconstruct:manyullyn_nugget",
+    "tconstruct:manyullyn_nugget",
+    "tconstruct:manyullyn_nugget",
+    "tconstruct:manyullyn_nugget",
+    "tconstruct:manyullyn_nugget"
+  ],
+  "result": {
+    "id": "tconstruct:manyullyn_ingot",
+    "count": 1
+  }
+}

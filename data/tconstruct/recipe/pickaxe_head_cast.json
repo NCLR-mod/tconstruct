@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blank_pattern",
+    "minecraft:gold_ingot",
+    "tconstruct:pickaxe_head"
+  ],
+  "result": {
+    "id": "tconstruct:pickaxe_head_cast",
+    "count": 1
+  }
+}

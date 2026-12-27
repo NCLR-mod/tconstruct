@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:clay_ball",
+    "minecraft:gravel",
+    "minecraft:sand"
+  ],
+  "result": {
+    "id": "tconstruct:grout",
+    "count": 2
+  }
+}

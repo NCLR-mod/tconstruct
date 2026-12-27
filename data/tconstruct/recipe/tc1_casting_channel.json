@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:seared_bricks",
+    "minecraft:bucket"
+  ],
+  "result": {
+    "id": "tconstruct:casting_channel",
+    "count": 2
+  }
+}

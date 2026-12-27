@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tconstruct:block/wool_slab_pink"
+    },
+    "type=top": {
+      "model": "tconstruct:block/wool_slab_pink",
+      "x": 180
+    },
+    "type=double": {
+      "model": "tconstruct:block/wool_slab_pink_double"
+    }
+  }
+}

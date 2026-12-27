@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:bacon",
+    "tconstruct:bacon",
+    "tconstruct:bacon",
+    "tconstruct:bacon",
+    "tconstruct:bacon",
+    "tconstruct:bacon",
+    "tconstruct:bacon",
+    "tconstruct:bacon",
+    "tconstruct:bacon"
+  ],
+  "result": {
+    "id": "tconstruct:meat_block",
+    "count": 1
+  }
+}

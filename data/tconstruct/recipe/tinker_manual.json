@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "tconstruct:seared_brick"
+  ],
+  "result": {
+    "id": "tconstruct:tinker_manual",
+    "count": 1
+  }
+}

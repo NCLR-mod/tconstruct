@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:part_builder",
+    "minecraft:oak_planks"
+  ],
+  "result": {
+    "id": "tconstruct:stencil_table",
+    "count": 1
+  }
+}

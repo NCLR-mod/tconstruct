@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:slime_crystal",
+    "tconstruct:slime_crystal",
+    "tconstruct:slime_crystal",
+    "tconstruct:slime_crystal",
+    "tconstruct:slime_crystal",
+    "tconstruct:slime_crystal",
+    "tconstruct:slime_crystal",
+    "tconstruct:slime_crystal",
+    "tconstruct:slime_crystal"
+  ],
+  "result": {
+    "id": "tconstruct:green_congealed_slime",
+    "count": 1
+  }
+}

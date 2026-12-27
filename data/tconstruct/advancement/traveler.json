@@ -1,0 +1,36 @@
+{
+  "parent": "tconstruct:root",
+  "display": {
+    "icon": {
+      "id": "tconstruct:travel_wings"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.traveler.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.traveler.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_travel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tconstruct:travel_goggles",
+              "tconstruct:travel_vest",
+              "tconstruct:travel_wings",
+              "tconstruct:travel_boots",
+              "tconstruct:travel_gloves",
+              "tconstruct:travel_belt"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

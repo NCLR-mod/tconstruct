@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "tconstruct:blank_pattern"
+  ],
+  "result": {
+    "id": "tconstruct:tinkers_diary",
+    "count": 1
+  }
+}

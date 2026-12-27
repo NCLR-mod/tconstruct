@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:nether_cobalt"
+  ],
+  "result": {
+    "id": "tconstruct:cobalt_ingot",
+    "count": 2
+  }
+}

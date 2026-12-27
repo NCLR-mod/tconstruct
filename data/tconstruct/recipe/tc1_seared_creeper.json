@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:seared_bricks",
+    "minecraft:gunpowder"
+  ],
+  "result": {
+    "id": "tconstruct:seared_creeper_bricks",
+    "count": 2
+  }
+}

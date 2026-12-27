@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "tconstruct:block/mycelium_slab",
+    "top": "tconstruct:block/mycelium_slab",
+    "side": "tconstruct:block/mycelium_slab",
+    "particle": "tconstruct:block/mycelium_slab"
+  }
+}

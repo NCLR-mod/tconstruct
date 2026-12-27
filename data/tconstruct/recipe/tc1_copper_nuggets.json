@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:copper_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:copper_nugget",
+    "count": 9
+  }
+}

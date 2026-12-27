@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:axe_head",
+    "tconstruct:shovel_head",
+    "tconstruct:tool_handle",
+    "minecraft:oak_planks"
+  ],
+  "result": {
+    "id": "tconstruct:wood_mattock",
+    "count": 1
+  }
+}

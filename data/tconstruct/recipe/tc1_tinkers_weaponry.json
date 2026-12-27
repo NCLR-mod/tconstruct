@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "tconstruct:arrowhead"
+  ],
+  "result": {
+    "id": "tconstruct:tinkers_weaponry",
+    "count": 1
+  }
+}

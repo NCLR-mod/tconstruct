@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tconstruct:block/dirt_slab"
+    },
+    "type=top": {
+      "model": "tconstruct:block/dirt_slab",
+      "x": 180
+    },
+    "type=double": {
+      "model": "tconstruct:block/dirt_slab_double"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:cobalt_ingot",
+    "tconstruct:cobalt_ingot",
+    "minecraft:netherite_scrap"
+  ],
+  "result": {
+    "id": "tconstruct:manyullyn_ingot",
+    "count": 1
+  }
+}

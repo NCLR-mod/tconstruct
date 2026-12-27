@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bamboo",
+    "minecraft:bamboo",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "tconstruct:punji",
+    "count": 2
+  }
+}

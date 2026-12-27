@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:green_congealed_slime",
+    "tconstruct:green_congealed_slime",
+    "minecraft:bucket"
+  ],
+  "result": {
+    "id": "tconstruct:slime_channel",
+    "count": 1
+  }
+}

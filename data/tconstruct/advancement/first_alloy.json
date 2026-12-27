@@ -1,0 +1,34 @@
+{
+  "parent": "tconstruct:first_smelt",
+  "display": {
+    "icon": {
+      "id": "tconstruct:bronze_ingot"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.first_alloy.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.first_alloy.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_alloy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tconstruct:bronze_ingot",
+              "tconstruct:steel_ingot",
+              "tconstruct:alumite_ingot",
+              "tconstruct:aluminum_brass_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

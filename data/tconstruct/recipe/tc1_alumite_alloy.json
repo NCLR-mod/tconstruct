@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:aluminum_ingot",
+    "tconstruct:aluminum_ingot",
+    "tconstruct:obsidian_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:alumite_ingot",
+    "count": 2
+  }
+}

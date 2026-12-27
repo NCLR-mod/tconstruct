@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blank_pattern",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "tconstruct:pattern_binding",
+    "count": 1
+  }
+}

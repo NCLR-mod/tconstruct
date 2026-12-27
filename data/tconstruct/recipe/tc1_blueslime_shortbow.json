@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:stick",
+    "tconstruct:bowstring",
+    "tconstruct:blue_slime_crystal"
+  ],
+  "result": {
+    "id": "tconstruct:blueslime_shortbow",
+    "count": 1
+  }
+}

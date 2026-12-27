@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:seared_stone",
+    "minecraft:gravel"
+  ],
+  "result": {
+    "id": "tconstruct:seared_road",
+    "count": 2
+  }
+}

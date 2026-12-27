@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:crafting_table",
+    "minecraft:oak_planks"
+  ],
+  "result": {
+    "id": "tconstruct:crafting_station",
+    "count": 1
+  }
+}

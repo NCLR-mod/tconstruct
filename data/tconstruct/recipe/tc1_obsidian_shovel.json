@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:shovel_head",
+    "tconstruct:tool_handle",
+    "tconstruct:obsidian_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:obsidian_shovel",
+    "count": 1
+  }
+}

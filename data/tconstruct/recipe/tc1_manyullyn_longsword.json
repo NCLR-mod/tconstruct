@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:sword_blade",
+    "tconstruct:medium_guard",
+    "tconstruct:tool_handle",
+    "tconstruct:manyullyn_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:manyullyn_longsword",
+    "count": 1
+  }
+}

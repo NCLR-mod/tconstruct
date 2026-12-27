@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:broad_axe_head",
+    "tconstruct:tough_handle",
+    "tconstruct:large_plate",
+    "tconstruct:cobalt_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:cobalt_lumberaxe",
+    "count": 1
+  }
+}

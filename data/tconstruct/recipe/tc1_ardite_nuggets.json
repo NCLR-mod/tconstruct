@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:ardite_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:ardite_nugget",
+    "count": 9
+  }
+}

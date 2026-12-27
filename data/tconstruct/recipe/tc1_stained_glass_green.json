@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:clear_glass",
+    "minecraft:green_dye"
+  ],
+  "result": {
+    "id": "tconstruct:stained_glass_green",
+    "count": 2
+  }
+}

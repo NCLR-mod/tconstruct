@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:stick",
+    "tconstruct:bowstring",
+    "tconstruct:slime_crystal"
+  ],
+  "result": {
+    "id": "tconstruct:slime_longbow",
+    "count": 1
+  }
+}

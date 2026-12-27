@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:tinker_station",
+    "minecraft:iron_block"
+  ],
+  "result": {
+    "id": "tconstruct:tool_forge",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:nether_ardite"
+  ],
+  "result": {
+    "id": "tconstruct:ardite_ingot",
+    "count": 2
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:stick",
+    "tconstruct:bowstring",
+    "tconstruct:paper_stack"
+  ],
+  "result": {
+    "id": "tconstruct:paper_shortbow",
+    "count": 1
+  }
+}

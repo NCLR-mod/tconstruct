@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:bronze_nugget",
+    "tconstruct:bronze_nugget",
+    "tconstruct:bronze_nugget",
+    "tconstruct:bronze_nugget",
+    "tconstruct:bronze_nugget",
+    "tconstruct:bronze_nugget",
+    "tconstruct:bronze_nugget",
+    "tconstruct:bronze_nugget",
+    "tconstruct:bronze_nugget"
+  ],
+  "result": {
+    "id": "tconstruct:bronze_ingot",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blue_slime_crystal",
+    "tconstruct:blue_slime_crystal",
+    "tconstruct:blue_slime_crystal",
+    "tconstruct:blue_slime_crystal",
+    "tconstruct:blue_slime_crystal",
+    "tconstruct:blue_slime_crystal",
+    "tconstruct:blue_slime_crystal",
+    "tconstruct:blue_slime_crystal",
+    "tconstruct:blue_slime_crystal"
+  ],
+  "result": {
+    "id": "tconstruct:blue_congealed_slime",
+    "count": 1
+  }
+}

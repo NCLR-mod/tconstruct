@@ -1,0 +1,22 @@
+{
+  "parent": "tconstruct:smeltery_controller",
+  "display": {
+    "icon": {
+      "id": "tconstruct:cobalt_ingot"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.first_smelt.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.first_smelt.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "smelted": {
+      "trigger": "tconstruct:smelt"
+    }
+  }
+}

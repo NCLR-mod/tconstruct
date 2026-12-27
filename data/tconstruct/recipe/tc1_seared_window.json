@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:seared_glass",
+    "tconstruct:seared_bricks"
+  ],
+  "result": {
+    "id": "tconstruct:seared_window",
+    "count": 1
+  }
+}

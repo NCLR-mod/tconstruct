@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:coagulated_blood",
+    "tconstruct:coagulated_blood",
+    "minecraft:bucket"
+  ],
+  "result": {
+    "id": "tconstruct:blood_channel",
+    "count": 1
+  }
+}

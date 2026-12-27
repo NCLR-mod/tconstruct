@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:broad_axe_head",
+    "tconstruct:tough_handle",
+    "tconstruct:wide_guard",
+    "minecraft:flint"
+  ],
+  "result": {
+    "id": "tconstruct:flint_battleaxe",
+    "count": 1
+  }
+}

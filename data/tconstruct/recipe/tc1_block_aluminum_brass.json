@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "III",
+    "III"
+  ],
+  "key": {
+    "I": "tconstruct:aluminum_brass_ingot"
+  },
+  "result": {
+    "id": "tconstruct:aluminum_brass_block",
+    "count": 1
+  }
+}

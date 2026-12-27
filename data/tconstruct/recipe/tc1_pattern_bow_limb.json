@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blank_pattern",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "tconstruct:pattern_bow_limb",
+    "count": 1
+  }
+}

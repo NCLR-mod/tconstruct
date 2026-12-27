@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tconstruct:block/wool_slab_lime"
+    },
+    "type=top": {
+      "model": "tconstruct:block/wool_slab_lime",
+      "x": 180
+    },
+    "type=double": {
+      "model": "tconstruct:block/wool_slab_lime_double"
+    }
+  }
+}

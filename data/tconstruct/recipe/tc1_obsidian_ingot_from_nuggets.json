@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:obsidian_nugget",
+    "tconstruct:obsidian_nugget",
+    "tconstruct:obsidian_nugget",
+    "tconstruct:obsidian_nugget",
+    "tconstruct:obsidian_nugget",
+    "tconstruct:obsidian_nugget",
+    "tconstruct:obsidian_nugget",
+    "tconstruct:obsidian_nugget",
+    "tconstruct:obsidian_nugget"
+  ],
+  "result": {
+    "id": "tconstruct:obsidian_ingot",
+    "count": 1
+  }
+}

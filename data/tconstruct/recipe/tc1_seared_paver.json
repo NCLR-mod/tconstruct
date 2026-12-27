@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:seared_bricks",
+    "minecraft:stone"
+  ],
+  "result": {
+    "id": "tconstruct:seared_paver",
+    "count": 2
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "parent": "tconstruct:toolsmith",
+  "display": {
+    "icon": {
+      "id": "tconstruct:manyullyn_pickaxe"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.master_toolsmith.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.master_toolsmith.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "manyullyn_tool": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tconstruct:manyullyn_pickaxe",
+              "tconstruct:manyullyn_shovel",
+              "tconstruct:manyullyn_hatchet",
+              "tconstruct:manyullyn_broadsword",
+              "tconstruct:manyullyn_longsword",
+              "tconstruct:manyullyn_rapier",
+              "tconstruct:manyullyn_dagger",
+              "tconstruct:manyullyn_cutlass",
+              "tconstruct:manyullyn_frypan",
+              "tconstruct:manyullyn_battlesign",
+              "tconstruct:manyullyn_mattock",
+              "tconstruct:manyullyn_chisel",
+              "tconstruct:manyullyn_lumberaxe",
+              "tconstruct:manyullyn_cleaver",
+              "tconstruct:manyullyn_scythe",
+              "tconstruct:manyullyn_excavator",
+              "tconstruct:manyullyn_hammer",
+              "tconstruct:manyullyn_battleaxe",
+              "tconstruct:manyullyn_shortbow",
+              "tconstruct:manyullyn_longbow",
+              "tconstruct:manyullyn_crossbow"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

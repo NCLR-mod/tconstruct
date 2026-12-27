@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:sign_head",
+    "tconstruct:tool_handle",
+    "tconstruct:slime_crystal"
+  ],
+  "result": {
+    "id": "tconstruct:slime_battlesign",
+    "count": 1
+  }
+}

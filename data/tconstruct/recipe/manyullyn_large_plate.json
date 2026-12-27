@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blank_pattern",
+    "tconstruct:manyullyn_ingot",
+    "tconstruct:manyullyn_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:large_plate",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:glue_ball",
+    "tconstruct:glue_ball",
+    "tconstruct:glue_ball",
+    "tconstruct:glue_ball",
+    "tconstruct:glue_ball",
+    "tconstruct:glue_ball",
+    "tconstruct:glue_ball",
+    "tconstruct:glue_ball",
+    "tconstruct:glue_ball"
+  ],
+  "result": {
+    "id": "tconstruct:glue_block",
+    "count": 1
+  }
+}

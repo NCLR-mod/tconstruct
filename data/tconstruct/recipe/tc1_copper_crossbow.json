@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:stick",
+    "tconstruct:bowstring",
+    "tconstruct:copper_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:copper_crossbow",
+    "count": 1
+  }
+}

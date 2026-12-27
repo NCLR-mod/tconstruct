@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blank_pattern",
+    "minecraft:bone",
+    "minecraft:slime_ball"
+  ],
+  "result": {
+    "id": "tconstruct:tough_handle",
+    "count": 1
+  }
+}

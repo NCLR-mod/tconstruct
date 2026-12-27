@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blank_pattern",
+    "minecraft:iron_ingot",
+    "minecraft:cobblestone"
+  ],
+  "result": {
+    "id": "tconstruct:shovel_head",
+    "count": 1
+  }
+}

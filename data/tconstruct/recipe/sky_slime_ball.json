@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:slime_ball",
+    "minecraft:light_blue_dye"
+  ],
+  "result": {
+    "id": "tconstruct:sky_slime_ball",
+    "count": 2
+  }
+}

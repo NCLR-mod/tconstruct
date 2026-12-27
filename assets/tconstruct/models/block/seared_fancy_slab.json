@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "tconstruct:block/seared_fancy_slab",
+    "top": "tconstruct:block/seared_fancy_slab",
+    "side": "tconstruct:block/seared_fancy_slab",
+    "particle": "tconstruct:block/seared_fancy_slab"
+  }
+}

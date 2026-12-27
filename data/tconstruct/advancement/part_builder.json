@@ -1,0 +1,22 @@
+{
+  "parent": "tconstruct:root",
+  "display": {
+    "icon": {
+      "id": "tconstruct:blank_pattern"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.part_builder.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.part_builder.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "part_crafted": {
+      "trigger": "tconstruct:part_builder"
+    }
+  }
+}

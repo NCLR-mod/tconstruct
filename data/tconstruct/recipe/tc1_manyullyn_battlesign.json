@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:sign_head",
+    "tconstruct:tool_handle",
+    "tconstruct:manyullyn_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:manyullyn_battlesign",
+    "count": 1
+  }
+}

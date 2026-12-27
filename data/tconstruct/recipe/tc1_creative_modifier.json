@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:nether_star",
+    "tconstruct:creative_modifier"
+  ],
+  "result": {
+    "id": "tconstruct:creative_modifier",
+    "count": 1
+  }
+}

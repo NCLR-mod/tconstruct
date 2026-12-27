@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tconstruct:block/grout_slab"
+    },
+    "type=top": {
+      "model": "tconstruct:block/grout_slab",
+      "x": 180
+    },
+    "type=double": {
+      "model": "tconstruct:block/grout_slab_double"
+    }
+  }
+}

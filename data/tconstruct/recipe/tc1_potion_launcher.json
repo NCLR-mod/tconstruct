@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:crossbow",
+    "tconstruct:crossbar",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:potion_launcher",
+    "count": 1
+  }
+}

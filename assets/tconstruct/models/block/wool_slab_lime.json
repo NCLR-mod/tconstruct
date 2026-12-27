@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "tconstruct:block/wool_slab_lime",
+    "top": "tconstruct:block/wool_slab_lime",
+    "side": "tconstruct:block/wool_slab_lime",
+    "particle": "tconstruct:block/wool_slab_lime"
+  }
+}

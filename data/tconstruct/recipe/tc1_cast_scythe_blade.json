@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blank_cast",
+    "minecraft:gold_ingot",
+    "tconstruct:scythe_blade"
+  ],
+  "result": {
+    "id": "tconstruct:scythe_blade_cast",
+    "count": 1
+  }
+}

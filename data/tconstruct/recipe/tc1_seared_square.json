@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:seared_bricks",
+    "minecraft:stone_bricks"
+  ],
+  "result": {
+    "id": "tconstruct:seared_square_bricks",
+    "count": 2
+  }
+}

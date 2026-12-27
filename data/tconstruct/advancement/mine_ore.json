@@ -1,0 +1,22 @@
+{
+  "parent": "tconstruct:root",
+  "display": {
+    "icon": {
+      "id": "tconstruct:copper_ore"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.mine_ore.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.mine_ore.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "mined_ore": {
+      "trigger": "tconstruct:mine_ore"
+    }
+  }
+}

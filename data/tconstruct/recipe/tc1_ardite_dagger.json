@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:knife_blade",
+    "tconstruct:crossbar",
+    "tconstruct:tool_handle",
+    "tconstruct:ardite_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:ardite_dagger",
+    "count": 1
+  }
+}

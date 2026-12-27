@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:axe_head",
+    "tconstruct:tool_handle",
+    "tconstruct:bronze_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:bronze_hatchet",
+    "count": 1
+  }
+}

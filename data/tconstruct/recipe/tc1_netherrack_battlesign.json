@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:sign_head",
+    "tconstruct:tool_handle",
+    "minecraft:netherrack"
+  ],
+  "result": {
+    "id": "tconstruct:netherrack_battlesign",
+    "count": 1
+  }
+}

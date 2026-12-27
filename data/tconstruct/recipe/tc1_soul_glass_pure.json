@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:soul_glass",
+    "minecraft:glass"
+  ],
+  "result": {
+    "id": "tconstruct:soul_glass_pure",
+    "count": 2
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blank_pattern",
+    "minecraft:clay_ball"
+  ],
+  "result": {
+    "id": "tconstruct:blank_cast",
+    "count": 1
+  }
+}

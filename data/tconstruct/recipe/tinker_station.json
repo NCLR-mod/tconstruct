@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:part_builder",
+    "tconstruct:seared_brick",
+    "tconstruct:seared_brick",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:tinker_station",
+    "count": 1
+  }
+}

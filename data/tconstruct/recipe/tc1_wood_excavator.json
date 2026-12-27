@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:excavator_head",
+    "tconstruct:tough_handle",
+    "tconstruct:large_plate",
+    "minecraft:oak_planks"
+  ],
+  "result": {
+    "id": "tconstruct:wood_excavator",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:sword_blade",
+    "tconstruct:medium_guard",
+    "tconstruct:tool_handle",
+    "tconstruct:slime_crystal"
+  ],
+  "result": {
+    "id": "tconstruct:slime_longsword",
+    "count": 1
+  }
+}

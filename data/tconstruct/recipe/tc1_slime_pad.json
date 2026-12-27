@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:green_congealed_slime",
+    "minecraft:slime_ball"
+  ],
+  "result": {
+    "id": "tconstruct:slime_pad",
+    "count": 2
+  }
+}

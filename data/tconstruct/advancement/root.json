@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "tconstruct:seared_bricks"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.root.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "background": "tconstruct:gui/advancements/backgrounds/seared"
+  },
+  "criteria": {
+    "joined": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "tconstruct:smeltery_controller",
+  "display": {
+    "icon": {
+      "id": "tconstruct:casting_table"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.casting_table.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.casting_table.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_casting": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tconstruct:casting_table",
+              "tconstruct:casting_basin"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

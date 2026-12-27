@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "GGG"
+  ],
+  "key": {
+    "G": "tconstruct:stained_glass_lime"
+  },
+  "result": {
+    "id": "tconstruct:stained_glass_pane_lime",
+    "count": 16
+  }
+}

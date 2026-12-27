@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "BFB",
+    "BBB"
+  ],
+  "key": {
+    "B": "tconstruct:seared_bricks",
+    "F": "minecraft:furnace"
+  },
+  "result": {
+    "id": "tconstruct:seared_controller",
+    "count": 1
+  }
+}

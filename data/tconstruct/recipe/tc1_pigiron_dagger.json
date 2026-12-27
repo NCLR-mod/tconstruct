@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:knife_blade",
+    "tconstruct:crossbar",
+    "tconstruct:tool_handle",
+    "tconstruct:pig_iron_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:pigiron_dagger",
+    "count": 1
+  }
+}

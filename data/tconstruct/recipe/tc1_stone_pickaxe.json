@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:pickaxe_head",
+    "tconstruct:tool_handle",
+    "tconstruct:binding",
+    "minecraft:cobblestone"
+  ],
+  "result": {
+    "id": "tconstruct:stone_pickaxe",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:red_heart_canister",
+    "minecraft:gold_block",
+    "minecraft:apple"
+  ],
+  "result": {
+    "id": "tconstruct:yellow_heart_canister",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:stick",
+    "tconstruct:bowstring",
+    "minecraft:netherrack"
+  ],
+  "result": {
+    "id": "tconstruct:netherrack_shortbow",
+    "count": 1
+  }
+}

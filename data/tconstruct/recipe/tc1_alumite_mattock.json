@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:axe_head",
+    "tconstruct:shovel_head",
+    "tconstruct:tool_handle",
+    "tconstruct:alumite_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:alumite_mattock",
+    "count": 1
+  }
+}

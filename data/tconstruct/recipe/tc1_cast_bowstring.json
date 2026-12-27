@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blank_cast",
+    "minecraft:gold_ingot",
+    "tconstruct:bowstring"
+  ],
+  "result": {
+    "id": "tconstruct:bowstring_cast",
+    "count": 1
+  }
+}

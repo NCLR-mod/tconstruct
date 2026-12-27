@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SRS",
+    "SSS"
+  ],
+  "key": {
+    "S": "tconstruct:seared_bricks",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "tconstruct:landmine",
+    "count": 1
+  }
+}

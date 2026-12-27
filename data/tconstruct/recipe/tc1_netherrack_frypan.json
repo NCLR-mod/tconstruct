@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:frypan_head",
+    "tconstruct:tool_handle",
+    "minecraft:netherrack"
+  ],
+  "result": {
+    "id": "tconstruct:netherrack_frypan",
+    "count": 1
+  }
+}

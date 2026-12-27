@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:scythe_blade",
+    "tconstruct:tough_handle",
+    "tconstruct:large_plate",
+    "minecraft:bone"
+  ],
+  "result": {
+    "id": "tconstruct:bone_scythe",
+    "count": 1
+  }
+}

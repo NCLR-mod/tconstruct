@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:heart_canister_empty",
+    "minecraft:redstone_block",
+    "minecraft:apple"
+  ],
+  "result": {
+    "id": "tconstruct:red_heart_canister",
+    "count": 1
+  }
+}

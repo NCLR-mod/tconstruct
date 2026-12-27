@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:frypan_head",
+    "tconstruct:tool_handle",
+    "minecraft:bone"
+  ],
+  "result": {
+    "id": "tconstruct:bone_frypan",
+    "count": 1
+  }
+}

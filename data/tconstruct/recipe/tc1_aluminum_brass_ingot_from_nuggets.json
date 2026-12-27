@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:aluminum_brass_nugget",
+    "tconstruct:aluminum_brass_nugget",
+    "tconstruct:aluminum_brass_nugget",
+    "tconstruct:aluminum_brass_nugget",
+    "tconstruct:aluminum_brass_nugget",
+    "tconstruct:aluminum_brass_nugget",
+    "tconstruct:aluminum_brass_nugget",
+    "tconstruct:aluminum_brass_nugget",
+    "tconstruct:aluminum_brass_nugget"
+  ],
+  "result": {
+    "id": "tconstruct:aluminum_brass_ingot",
+    "count": 1
+  }
+}

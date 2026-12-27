@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:hammer_head",
+    "tconstruct:tough_handle",
+    "tconstruct:large_plate",
+    "minecraft:bone"
+  ],
+  "result": {
+    "id": "tconstruct:bone_hammer",
+    "count": 1
+  }
+}

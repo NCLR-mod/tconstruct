@@ -1,0 +1,29 @@
+{
+  "parent": "tconstruct:first_alloy",
+  "display": {
+    "icon": {
+      "id": "tconstruct:manyullyn_ingot"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.manyullyn_ingot.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.manyullyn_ingot.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_manyullyn": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tconstruct:manyullyn_ingot"
+          }
+        ]
+      }
+    }
+  }
+}

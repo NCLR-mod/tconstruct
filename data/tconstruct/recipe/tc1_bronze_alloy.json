@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:copper_ingot",
+    "tconstruct:copper_ingot",
+    "tconstruct:tin_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:bronze_ingot",
+    "count": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:seared_bricks",
+    "minecraft:flint"
+  ],
+  "result": {
+    "id": "tconstruct:seared_cracked_bricks",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blue_slime_crystal",
+    "tconstruct:slime_crystal",
+    "minecraft:amethyst_shard"
+  ],
+  "result": {
+    "id": "tconstruct:purple_congealed_slime",
+    "count": 1
+  }
+}

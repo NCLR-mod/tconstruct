@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blank_cast",
+    "minecraft:gold_ingot",
+    "tconstruct:sign_head"
+  ],
+  "result": {
+    "id": "tconstruct:sign_head_cast",
+    "count": 1
+  }
+}

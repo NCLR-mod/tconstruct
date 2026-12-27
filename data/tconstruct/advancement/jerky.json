@@ -1,0 +1,47 @@
+{
+  "parent": "tconstruct:drying_rack",
+  "display": {
+    "icon": {
+      "id": "tconstruct:jerky_beef"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.jerky.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.jerky.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "dried": {
+      "trigger": "tconstruct:dry_food"
+    },
+    "jerky_items": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tconstruct:jerky_beef",
+              "tconstruct:jerky_pork",
+              "tconstruct:jerky_chicken",
+              "tconstruct:jerky_mutton",
+              "tconstruct:jerky_fish",
+              "tconstruct:jerky_zombie",
+              "tconstruct:jerky_blueslime",
+              "tconstruct:jerky_blood"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dried",
+      "jerky_items"
+    ]
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:axe_head",
+    "tconstruct:tool_handle",
+    "tconstruct:ardite_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:ardite_hatchet",
+    "count": 1
+  }
+}

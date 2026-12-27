@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:pickaxe_head",
+    "tconstruct:tool_handle",
+    "tconstruct:binding",
+    "tconstruct:copper_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:copper_pickaxe",
+    "count": 1
+  }
+}

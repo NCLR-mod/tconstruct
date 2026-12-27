@@ -1,0 +1,22 @@
+{
+  "parent": "tconstruct:first_cast",
+  "display": {
+    "icon": {
+      "id": "tconstruct:cobalt_pickaxe"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.toolsmith.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.toolsmith.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "assembled": {
+      "trigger": "tconstruct:assemble"
+    }
+  }
+}

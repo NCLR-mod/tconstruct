@@ -1,0 +1,79 @@
+{
+  "parent": "tconstruct:tinker_manual",
+  "display": {
+    "icon": {
+      "id": "tconstruct:materials_and_you_2"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.bookworm.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.bookworm.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "book_manual": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tconstruct:tinker_manual"
+          }
+        ]
+      }
+    },
+    "book_materials": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tconstruct:materials_and_you"
+          }
+        ]
+      }
+    },
+    "book_materials2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tconstruct:materials_and_you_2"
+          }
+        ]
+      }
+    },
+    "book_secrets": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tconstruct:smeltery_secrets"
+          }
+        ]
+      }
+    },
+    "book_diary": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tconstruct:tinkers_diary"
+          }
+        ]
+      }
+    },
+    "book_weaponry": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tconstruct:tinkers_weaponry"
+          }
+        ]
+      }
+    }
+  }
+}

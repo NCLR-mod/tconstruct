@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:knife_blade",
+    "tconstruct:crossbar",
+    "tconstruct:tool_handle",
+    "minecraft:flint"
+  ],
+  "result": {
+    "id": "tconstruct:flint_dagger",
+    "count": 1
+  }
+}

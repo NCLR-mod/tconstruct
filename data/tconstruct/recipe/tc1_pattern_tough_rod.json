@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:blank_pattern",
+    "minecraft:bone"
+  ],
+  "result": {
+    "id": "tconstruct:pattern_tough_rod",
+    "count": 1
+  }
+}

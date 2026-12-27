@@ -1,0 +1,32 @@
+{
+  "parent": "tconstruct:root",
+  "display": {
+    "icon": {
+      "id": "tconstruct:tinker_manual"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.tinker_manual.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.tinker_manual.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_manual": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tconstruct:tinker_manual",
+              "tconstruct:materials_and_you"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

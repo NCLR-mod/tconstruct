@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SGS",
+    "SSS"
+  ],
+  "key": {
+    "S": "tconstruct:blue_slime_crystal",
+    "G": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "tconstruct:slime_explosive",
+    "count": 1
+  }
+}

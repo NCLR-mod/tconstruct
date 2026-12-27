@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:knife_blade",
+    "tconstruct:crossbar",
+    "tconstruct:tool_handle",
+    "tconstruct:copper_ingot"
+  ],
+  "result": {
+    "id": "tconstruct:copper_dagger",
+    "count": 1
+  }
+}

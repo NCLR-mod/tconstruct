@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:sword_blade",
+    "tconstruct:crossbar",
+    "tconstruct:tool_handle",
+    "tconstruct:blue_slime_crystal"
+  ],
+  "result": {
+    "id": "tconstruct:blueslime_rapier",
+    "count": 1
+  }
+}

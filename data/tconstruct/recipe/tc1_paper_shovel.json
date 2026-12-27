@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:shovel_head",
+    "tconstruct:tool_handle",
+    "tconstruct:paper_stack"
+  ],
+  "result": {
+    "id": "tconstruct:paper_shovel",
+    "count": 1
+  }
+}

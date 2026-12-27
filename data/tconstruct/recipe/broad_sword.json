@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:sword_blade",
+    "tconstruct:wide_guard",
+    "tconstruct:tool_handle"
+  ],
+  "result": {
+    "id": "tconstruct:broad_sword",
+    "count": 1
+  }
+}

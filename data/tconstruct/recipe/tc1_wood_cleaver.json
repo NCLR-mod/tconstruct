@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:large_sword_blade",
+    "tconstruct:full_guard",
+    "tconstruct:tough_handle",
+    "minecraft:oak_planks"
+  ],
+  "result": {
+    "id": "tconstruct:wood_cleaver",
+    "count": 1
+  }
+}

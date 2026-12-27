@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "tconstruct:nether_ardite",
+  "result": {
+    "id": "tconstruct:ardite_ingot"
+  },
+  "experience": 0.8,
+  "cookingtime": 200
+}

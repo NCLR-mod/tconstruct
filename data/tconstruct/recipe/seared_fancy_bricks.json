@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:seared_bricks",
+    "minecraft:gold_nugget"
+  ],
+  "result": {
+    "id": "tconstruct:seared_fancy_bricks",
+    "count": 1
+  }
+}

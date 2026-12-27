@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "tconstruct:block/seared_creeper_slab",
+    "top": "tconstruct:block/seared_creeper_slab",
+    "side": "tconstruct:block/seared_creeper_slab",
+    "particle": "tconstruct:block/seared_creeper_slab"
+  }
+}

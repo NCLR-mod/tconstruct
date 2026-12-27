@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:pickaxe_head",
+    "tconstruct:tool_handle",
+    "tconstruct:binding",
+    "tconstruct:blue_slime_crystal"
+  ],
+  "result": {
+    "id": "tconstruct:blueslime_pickaxe",
+    "count": 1
+  }
+}

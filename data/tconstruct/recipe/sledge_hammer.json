@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:hammer_head",
+    "tconstruct:tough_handle",
+    "tconstruct:large_plate"
+  ],
+  "result": {
+    "id": "tconstruct:sledge_hammer",
+    "count": 1
+  }
+}

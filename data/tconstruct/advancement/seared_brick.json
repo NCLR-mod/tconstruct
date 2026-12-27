@@ -1,0 +1,29 @@
+{
+  "parent": "tconstruct:root",
+  "display": {
+    "icon": {
+      "id": "tconstruct:seared_brick"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.seared_brick.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.seared_brick.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_brick": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tconstruct:seared_brick"
+          }
+        ]
+      }
+    }
+  }
+}

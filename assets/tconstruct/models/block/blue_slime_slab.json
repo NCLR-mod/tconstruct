@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "tconstruct:block/blue_slime_slab",
+    "top": "tconstruct:block/blue_slime_slab",
+    "side": "tconstruct:block/blue_slime_slab",
+    "particle": "tconstruct:block/blue_slime_slab"
+  }
+}

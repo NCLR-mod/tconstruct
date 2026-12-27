@@ -1,0 +1,22 @@
+{
+  "parent": "tconstruct:casting_table",
+  "display": {
+    "icon": {
+      "id": "tconstruct:pickaxe_head_cast"
+    },
+    "title": {
+      "translate": "advancements.tconstruct.first_cast.title"
+    },
+    "description": {
+      "translate": "advancements.tconstruct.first_cast.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "casted": {
+      "trigger": "tconstruct:cast"
+    }
+  }
+}

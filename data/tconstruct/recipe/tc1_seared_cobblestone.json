@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:seared_stone",
+    "minecraft:cobblestone"
+  ],
+  "result": {
+    "id": "tconstruct:seared_cobblestone",
+    "count": 2
+  }
+}

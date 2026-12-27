@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tconstruct:seared_bricks",
+    "tconstruct:seared_brick",
+    "tconstruct:seared_brick",
+    "minecraft:oak_planks"
+  ],
+  "result": {
+    "id": "tconstruct:casting_table",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "tconstruct:block/dirt_slab",
+    "top": "tconstruct:block/dirt_slab",
+    "side": "tconstruct:block/dirt_slab",
+    "particle": "tconstruct:block/dirt_slab"
+  }
+}
